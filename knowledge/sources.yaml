@@ -1,0 +1,18 @@
+# Rangdeklarationen für die Wissensbasis (SPEC_SPRINT2 §5)
+# Primärquellen rangieren über Schicht-C-Dokumenten (Direktive v2.1 §5).
+
+- source_id: faktenpapier
+  rank: USER_DOC
+  title: Faktenpapier Regulierung AT/EU 2025 (Schicht C, Zeugenaussage)
+
+- source_id: oesterreich_gv
+  rank: PRIMARY
+  title: Österreichisches Gesetzes- und Verordnungsmaterial E-Scooter
+
+- source_id: dsb_bericht_2025
+  rank: PRIMARY
+  title: DSB Tätigkeitsbericht 2025
+
+- source_id: eugh_pm_22_25
+  rank: PRIMARY
+  title: EuGH C-203/22 Dun & Bradstreet Austria

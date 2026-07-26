@@ -1,0 +1,38 @@
+# Domain→Rang-Deklaration für die Web-Verifikation (SPEC_SPRINT3 §3)
+# Die Präzedenzordnung ist Betreiber-Konfiguration, keine Modellentscheidung.
+
+- domain: ris.bka.gv.at
+  rank: PRIMARY
+  title: RIS Rechtsinformationssystem des Bundes
+
+- domain: dsb.gv.at
+  rank: PRIMARY
+  title: Österreichische Datenschutzbehörde
+
+- domain: curia.europa.eu
+  rank: PRIMARY
+  title: Gerichtshof der Europäischen Union
+
+- domain: eur-lex.europa.eu
+  rank: PRIMARY
+  title: EUR-Lex (EU-Recht)
+
+- domain: parlament.gv.at
+  rank: PRIMARY
+  title: Österreichisches Parlament
+
+- domain: statistik.at
+  rank: PRIMARY
+  title: Statistik Austria
+
+- domain: oesterreich.gv.at
+  rank: PRIMARY
+  title: Österreichisches Behördenportal
+
+- domain: wikidata.org
+  rank: WEB_SECONDARY
+  title: Wikidata (community-gepflegt)
+
+- domain: wikipedia.org
+  rank: WEB_SECONDARY
+  title: Wikipedia (community-gepflegt)

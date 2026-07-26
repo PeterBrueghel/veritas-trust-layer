@@ -1,0 +1,24 @@
+{
+  "query": { "original": "DSB Beschwerden 2025" },
+  "web": {
+    "results": [
+      {
+        "title": "Datenschutzberichte — DSB",
+        "url": "https://www.dsb.gv.at/datenschutzberichte.html",
+        "description": "Die Datenschutzbehörde legt jährlich einen Tätigkeitsbericht vor.",
+        "age": "2026-02-11"
+      },
+      {
+        "title": "RIS — Datenschutzgesetz",
+        "url": "https://ris.bka.gv.at/geltendefassung/dsg",
+        "description": "Bundesgesetz zum Schutz natürlicher Personen.",
+        "age": "2026-01-01"
+      },
+      {
+        "title": "Kein Protokoll-Eintrag",
+        "url": "ftp://verworfen.example/x",
+        "description": "Darf nicht übernommen werden."
+      }
+    ]
+  }
+}
