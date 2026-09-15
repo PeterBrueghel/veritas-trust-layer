@@ -4,7 +4,9 @@ Deterministischer Gegenpart zur Veritas-Direktive v2.1: zerlegt eine mit
 Markern versehene LLM-Antwort (`[belegt]`, `[abgeleitet: …]`, `[unsicher]`
 …) in einzelne Aussagen und prüft jede `[belegt]`-Aussage offline gegen
 eine Beleg-Registry. Kein Netzwerk, keine LLM-API (Mock-Provider für
-Tests). Verbindliche Schnittstellen: siehe `../SPEC.md`.
+Tests). Verbindliche Schnittstellen: interne Spezifikation (nicht Teil
+dieses Repos). Website, Härtetest-Video und Testnachweise:
+https://veritas-trust-layer.netlify.app
 
 ## Quickstart
 
@@ -71,7 +73,10 @@ Die Verifikation ist bewusst einfach gehalten (SPEC §4):
 End-to-End-Pipeline: Anfrage → Draft (LLM mit Veritas-v2.1-Instructions) →
 deterministischer Grounding-Check (Sprint-1-Kern) → semantischer Kritiker
 (zweites Modell, JSON-only, striktes `CriticResult`-Schema) → Formatter →
-Session-Log (JSONL). Verbindliche Schnittstellen: `../SPEC_SPRINT2.md`.
+Session-Log (JSONL). Verbindliche Schnittstellen: interne Spezifikation
+(nicht Teil dieses Repos). Die Veritas-Direktive v2.1 liegt diesem Repo
+als `VERITAS_DIREKTIVE_V2_1_PHRONESIS.md` bei; den Pfad dazu via
+`VERITAS_INSTRUCTIONS` setzen.
 
 ## Quickstart
 
@@ -129,9 +134,9 @@ Crash. **Kritiker-Loop:** Enthält `revised_answer` neue
 - API-Keys werden **ausschließlich** aus Umgebungsvariablen gelesen; es
   gibt keinen Default-Key im Code und bewusst **keinen** `.env`-Support
   (verhindert versehentliches Einchecken von Keys).
-- ⚠️ **Key-Rotation empfohlen:** Der Moonshot-API-Key wurde im Chat
-  geteilt und sollte rotiert werden, bevor das Profil `hybrid`
-  produktiv genutzt wird.
+- Hinweis: Der ursprüngliche Moonshot-API-Key aus der Entwicklungsphase
+  wurde rotiert und ist ungültig. Eigene Keys ausschließlich über
+  Umgebungsvariablen setzen.
 
 ## Nicht-Ziele (Sprint 2)
 

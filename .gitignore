@@ -9,4 +9,7 @@ dist/
 .pytest_cache/
 .cache/
 session_log.jsonl
-run_*.log
+*.log
+
+# Lokale, maschinenspezifische Starter (absolute Pfade dieses Rechners)
+VERITAS-START.cmd
