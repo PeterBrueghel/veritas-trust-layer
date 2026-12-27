@@ -8,6 +8,12 @@ Tests). Verbindliche Schnittstellen: interne Spezifikation (nicht Teil
 dieses Repos). Website, Härtetest-Video und Testnachweise:
 https://veritas-trust-layer.netlify.app
 
+## Optionaler Online-Dienst für deutsche Aussagen und Zahlen
+
+Stehen im Entwurf 14 Tage, in der Quelle aber 21? Der separate MCP-Dienst [VERITAS – German Claim and Number Checker](https://mcpize.com/mcp/aureus-veritas-de) vergleicht einen deutschen Satz mit einer mitgelieferten Textstelle. Er bewertet nicht die Verlässlichkeit der Quelle.
+
+`veritas_compare` kostet **0,02 USDC pro Aufruf** über x402 auf Base, auch bei `UNKLAR`. Für den lokalen Quickstart dieses Repositories ist der Dienst nicht erforderlich.
+
 ## Quickstart
 
 ```bash
